@@ -1,0 +1,15 @@
+export const locators = {
+  newTodoInput: 'input[placeholder="What needs to be done?"]',
+  todoListItems: '.todo-list li label',
+  deleteTodoButton: (todoText: string) => `xpath=//label[text()='${todoText}']/../button`,
+  itemToBeDeleted: (todoText: string) => `xpath=//label[text()='${todoText}']`,
+  todoItem: (todoText: string) => `.todo-list li:has(label:text-is('${todoText}'))`,
+  todoCheckbox: 'input[type="checkbox"]',
+  editInput: 'input.edit',
+  filter: (filter: string) => `//ul[@class='filters']//a[text()='${filter}']`,
+  clearCompletedButton: 'button.clear-completed',
+  toggleAll: 'label[for="toggle-all"]',
+  completedTodoLabel: (todoText: string) => `.todo-list li.completed label:has-text('${todoText}')`,
+  completedTodoCount: (todoText: string) => `.todo-list li.completed`,
+  completedTodoLabelCount: (todoText: string) => `.todo-list li.completed label:has-text('${todoText}')`,
+};
